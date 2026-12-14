@@ -8,8 +8,8 @@ import { Textarea } from "@/components/ui/textarea";
 
 export function ContactForm() {
   return (
-    <form action="https://formsubmit.co/Gary@CandBMechanical.com" method="POST" className="grid gap-5 rounded-lg border border-zinc-200 bg-zinc-50 p-5 shadow-sm sm:p-6">
-      <input type="hidden" name="_cc" value="Kalichristensen0610@gmail.com" />
+    <form action="https://formsubmit.co/info@christensenandcoagency.com" method="POST" className="grid gap-5 rounded-lg border border-zinc-200 bg-zinc-50 p-5 shadow-sm sm:p-6">
+      <input type="hidden" name="_cc" value="Gary@CandBMechanical.com" />
       <input type="hidden" name="_subject" value="New C&B Mechanical estimate request" />
       <input type="hidden" name="_template" value="table" />
       <input type="hidden" name="_captcha" value="true" />
